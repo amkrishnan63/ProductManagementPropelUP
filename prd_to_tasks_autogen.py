@@ -14,7 +14,7 @@ USE_ADVANCED_FEATURE_EXTRACTION = True  # If using features, prefer the advanced
 config_list = [
     {
         "model": "gpt-3.5-turbo",
-        "api_key": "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"
+        "api_key": "INSERT_YOUR_API_KEY_HERE"
     }
 ]
 
